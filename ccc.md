@@ -1,1 +1,1 @@
-fhjghj ![yyyy](C26.jpg)
+fhjghj ![yyyy](image/C26.jpg)
